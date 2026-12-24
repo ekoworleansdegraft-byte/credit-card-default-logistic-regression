@@ -1,0 +1,3 @@
+"Model","ROC_AUC","Sensitivity","Specificity"
+"Original Logistic Regression",0.949151700574435,0.30983164983165,0.995471767626655
+"Logistic Regression with Oversampling",0.94898687392083,0.885656565656566,0.867253126347564

@@ -1,0 +1,4 @@
+"Metric","Score"
+"Model Brier Score",0.0215704844902961
+"Baseline Brier Score",0.032727484375
+"Brier Skill Score",0.34090612516575
